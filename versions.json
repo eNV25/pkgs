@@ -2,7 +2,7 @@
   "version": 2,
   "data": {
     "cloudflare-warp-bin": {
-      "version": "2026.8.2115"
+      "version": "2026.9.3927"
     },
     "ff2mpv-rust": {
       "version": "1.1.7",
@@ -29,10 +29,10 @@
       "creation_time": "2022-02-02T19:02:55Z"
     },
     "psiphon-tunnel-core": {
-      "version": "2.0.42",
-      "gitref": "refs/tags/v2.0.42",
-      "url": "https://github.com/Psiphon-Labs/psiphon-tunnel-core/releases/tag/v2.0.42",
-      "creation_time": "2026-10-19T15:43:39Z"
+      "version": "2.0.44",
+      "gitref": "refs/tags/v2.0.44",
+      "url": "https://github.com/Psiphon-Labs/psiphon-tunnel-core/releases/tag/v2.0.44",
+      "creation_time": "2026-12-03T15:29:06Z"
     },
     "udsclient3-upm": {
       "version": "4.0.0"
